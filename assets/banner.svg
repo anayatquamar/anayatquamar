@@ -1,0 +1,22 @@
+<svg width="1200" height="220" viewBox="0 0 1200 220" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#042F2E"/>
+      <stop offset="50%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#1E1B4B"/>
+    </linearGradient>
+    <filter id="shadow3d" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="#000000" flood-opacity="0.75"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="220" rx="16" fill="url(#bgGrad)"/>
+  <circle cx="150" cy="40" r="120" fill="#10B981" fill-opacity="0.12"/>
+  <circle cx="1050" cy="180" r="140" fill="#6366F1" fill-opacity="0.15"/>
+  <path d="M0,170 C320,120 680,210 1200,155 L1200,220 L0,220 Z" fill="#020617" fill-opacity="0.45"/>
+  <text x="600" y="96" text-anchor="middle" font-family="Segoe UI, system-ui, -apple-system, sans-serif" font-size="52" font-weight="800" fill="#FFFFFF" filter="url(#shadow3d)" letter-spacing="1.2">
+    Mohammed Yesrab Quamar
+  </text>
+  <text x="600" y="142" text-anchor="middle" font-family="Segoe UI, system-ui, -apple-system, sans-serif" font-size="20" font-weight="600" fill="#34D399" letter-spacing="1">
+    Senior DevSecOps Engineer  |  Cloud Solutions Architect  |  Terraform &amp; Azure DevOps
+  </text>
+</svg>
